@@ -1,0 +1,199 @@
+**{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+
+    body{
+        font-family: Arial,sans-serif;
+         line-height: 1.6;
+    }
+    header{
+        background-color: #2B1B54;
+        display: flex;
+        justify-content: space-between;/*controle la repartition des elements*/
+        align-items: center;
+        padding: 15px 20px;
+    }
+    header img {
+    width: 120px;
+    height: auto;
+}
+nav {
+    display: flex; /*permet de mettre les elements sur une meme ligne */
+    /*gap: 1000px;cree 25 pixels d'espace entre les liens*/
+    align-items: center;
+    justify-content: space-between;
+    width: 700px;
+}
+    a{
+        color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;/* rend le texte legerement plus epais*/
+    transition: 0.3s;
+    }
+    a:hover {
+    color: #FF6B00;
+}
+#accueil {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #f5f3fa;
+}
+#accueil h1 {
+    font-size: 42px;
+    color: #2B1B54;
+    margin-bottom: 20px;/* cree un espace sous*/
+}
+#accueil p {
+    font-size: 18px;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+#accueil a {
+    display: inline-block;/*permet au lien de se comporter comme les petits block*/
+    background-color: #FF6B00;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+#atouts {
+    padding: 60px 40px;
+    text-align: center;
+    background-color: white;
+}
+
+.atouts-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.atouts-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.atout {
+    background-color: #f5f3fa;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.atout h3 {
+    color: #2B1B54;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+#formations {
+    padding: 60px 40px;
+    text-align: center;
+    background-color: #f5f3fa;
+}
+
+#formations ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    margin-top: 30px;
+}
+
+#formations li {
+    background-color: white;
+    color: #2B1B54;
+    padding: 25px 20px;
+    border-radius: 8px;
+    font-weight: bold;/*texte en gras*/
+    flex: 1;
+    max-width: 220px;/* evite que les cartes deviennent trop latge*/
+}
+
+#pourquoi-nous {
+    padding: 70px 40px;
+    text-align: center;
+    background-color: #2B1B54;
+    color:white
+}
+
+#pourquoi-nous h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#pourquoi-nous p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+}
+  .bouton-entretien {
+    display: inline-block;
+    background-color: #FF6B00;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.bouton-entretien:hover {
+    background-color: #d95700;
+    color: white;
+}
+  
+
+footer {
+    background-color: #1D1238;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;/* exige les liens ea passe en ligne s'il ya plus d'espace*/
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #accueil h1 {
+        font-size: 32px;
+    }
+
+    .atouts-container {
+        flex-direction: column;
+    }
+
+    #formations ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #formations li {
+        width: 100%;
+        max-width: 400px;
+    }
+
+
+}
