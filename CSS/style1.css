@@ -238,3 +238,201 @@ footer p {
     }
 
 }
+
+/* =========================
+   FORMULAIRE DE RÉSERVATION
+========================= */
+
+.reservation { /* Sélectionne la section qui contient le formulaire */
+    padding: 60px 20px; /* Ajoute de l'espace autour du formulaire */
+    background-color: white; /* Donne un fond blanc à la section */
+    text-align: center; /* Centre le titre */
+}
+
+.reservation h2 { /* Sélectionne le titre du formulaire */
+    color: #2B1B54; /* Utilise le violet nuit de notre charte */
+    font-size: 30px; /* Définit la taille du titre */
+    margin-bottom: 30px; /* Ajoute un espace sous le titre */
+}
+
+.reservation form { /* Sélectionne le formulaire */
+    max-width: 600px; /* Limite la largeur du formulaire */
+    margin: 0 auto; /* Centre le formulaire horizontalement */
+    display: flex; /* Utilise Flexbox */
+    flex-direction: column; /* Place les éléments les uns sous les autres */
+    gap: 10px; /* Ajoute un petit espace entre les éléments */
+    text-align: left; /* Aligne les textes à gauche */
+}
+
+.reservation label { /* Sélectionne les textes des champs */
+    color: #2B1B54; /* Met les labels en violet */
+    font-weight: bold; /* Rend les labels plus visibles */
+    margin-top: 10px; /* Ajoute un espace au-dessus */
+}
+
+.reservation input,
+.reservation select,
+.reservation textarea { /* Sélectionne les champs du formulaire */
+    width: 100%; /* Utilise toute la largeur disponible */
+    padding: 12px; /* Ajoute de l'espace à l'intérieur */
+    border: 1px solid #ccc; /* Ajoute une bordure grise */
+    border-radius: 6px; /* Arrondit les coins */
+    font-size: 16px; /* Définit la taille du texte */
+}
+
+.reservation textarea { /* Sélectionne la zone de message */
+    min-height: 120px; /* Donne une hauteur minimale */
+    resize: vertical; /* Permet de modifier seulement la hauteur */
+}
+
+.reservation button { /* Sélectionne le bouton d'envoi */
+    margin-top: 20px; /* Ajoute un espace au-dessus du bouton */
+    padding: 12px 25px; /* Ajoute de l'espace dans le bouton */
+    background-color: #FF6B00; /* Utilise notre orange vif */
+    color: white; /* Met le texte en blanc */
+    border: none; /* Retire la bordure */
+    border-radius: 6px; /* Arrondit les coins */
+    font-size: 16px; /* Définit la taille du texte */
+    font-weight: bold; /* Met le texte en gras */
+    cursor: pointer; /* Affiche une main au survol */
+    transition: 0.3s; /* Rend l'effet plus doux */
+}
+
+.reservation button:hover { /* S'active quand la souris passe sur le bouton */
+    background-color: #d95700; /* Assombrit légèrement l'orange */
+}
+
+@media (max-width: 768px) { /* S'applique aux écrans de 768px ou moins */
+
+    .reservation { /* Section réservation */
+        padding: 45px 20px; /* Réduit l'espace sur téléphone */
+    }
+
+    .reservation form { /* Formulaire */
+        width: 100%; /* Utilise toute la largeur disponible */
+    }
+    
+
+}
+
+
+/* =========================
+   PAGE CONTACT
+========================= */
+
+.contact-section { /* Sélectionne la section contenant les informations */
+    display: flex; /* Place les deux blocs sur une même ligne */
+    justify-content: center; /* Centre les blocs */
+    gap: 30px; /* Ajoute un espace entre les blocs */
+    padding: 60px 40px; /* Ajoute de l'espace autour de la section */
+    background-color: white; /* Donne un fond blanc */
+    flex-wrap: wrap; /* Permet aux blocs de passer à la ligne */
+}
+
+.contact-info,
+.contact-message { /* Sélectionne les deux blocs */
+    background-color: #f5f3fa; /* Donne un fond violet très clair */
+    padding: 30px; /* Ajoute de l'espace intérieur */
+    border-radius: 10px; /* Arrondit les coins */
+    width: 100%; /* Utilise la largeur disponible */
+    max-width: 450px; /* Limite la largeur des blocs */
+}
+
+.contact-info h2,
+.contact-message h2 { /* Sélectionne les titres des deux blocs */
+    color: #2B1B54; /* Utilise notre violet nuit */
+    margin-bottom: 20px; /* Ajoute un espace sous les titres */
+}
+
+.contact-info p,
+.contact-message p { /* Sélectionne les textes */
+    color: #555; /* Utilise une couleur grise */
+    line-height: 1.7; /* Augmente l'espace entre les lignes */
+    margin-bottom: 15px; /* Ajoute un espace entre les paragraphes */
+}
+
+.contact-message .bouton-entretien { /* Sélectionne le bouton de contact */
+    display: inline-block; /* Permet de lui donner une taille */
+    margin-top: 10px; /* Ajoute un espace au-dessus */
+}
+
+.telephone-input { /* Contient l'indicatif et le champ */
+    display: flex; /* Place +237 et le champ sur la même ligne */
+    align-items: center; /* Centre verticalement les éléments */
+}
+
+.telephone-input span { /* Sélectionne +237 */
+    background-color: #2B1B54; /* Donne un fond violet à l'indicatif */
+    color: white; /* Met +237 en blanc */
+    padding: 12px; /* Ajoute de l'espace autour de +237 */
+    border-radius: 6px 0 0 6px; /* Arrondit les coins de gauche */
+    font-weight: bold; /* Met +237 en gras */
+}
+
+.telephone-input input { /* Sélectionne le champ des 9 chiffres */
+    flex: 1; /* Utilise l'espace restant */
+    border-radius: 0 6px 6px 0; /* Arrondit les coins de droite */
+}
+.boutonentre{ /* Sélectionne le bouton Réserver un entretien */
+    display: inline-block; /* Permet au lien de prendre la forme d'un bouton */
+    background-color: #FF6B00; /* Donne la couleur orange de Kore-Tech */
+    color: white; /* Met le texte en blanc */
+    padding: 12px 25px; /* Ajoute de l'espace autour du texte */
+    border-radius: 6px; /* Arrondit les coins du bouton */
+    font-weight: bold; /* Met le texte en gras */
+    text-decoration: none; /* Supprime le soulignement du lien */
+    transition: 0.3s; /* Rend l'effet au survol plus doux */
+}
+
+.boutonentre:hover { /* S'active lorsque la souris passe sur le bouton */
+    background-color: #d95700; /* Assombrit le bouton au survol */
+    color: white; /* Garde le texte en blanc */
+}
+
+@media (max-width: 768px) { /* S'applique aux petits écrans */
+
+    .contact-section { /* Section contact */
+        padding: 45px 20px; /* Réduit l'espace autour */
+        flex-direction: column; /* Place les blocs l'un sous l'autre */
+        align-items: center; /* Centre les blocs */
+    }
+
+    .contact-info,
+    .contact-message { /* Les deux blocs */
+        max-width: 400px; /* Limite leur largeur */
+    }
+    
+}
+
+@media (max-width: 768px) { /* S'applique aux écrans de 768px ou moins */
+
+    header { /* Sélectionne l'en-tête */
+        flex-direction: column; /* Place le logo au-dessus du menu */
+        gap: 20px; /* Ajoute un espace entre le logo et le menu */
+        padding: 20px; /* Réduit l'espace autour du header */
+    }
+
+    nav { /* Sélectionne le menu */
+        flex-wrap: wrap; /* Permet aux liens de passer à la ligne */
+        justify-content: center; /* Centre les liens */
+        gap: 15px; /* Ajoute un espace entre les liens */
+    }
+
+    #accueil h1 { /* Sélectionne le grand titre de l'accueil */
+        font-size: 32px; /* Réduit la taille du titre */
+    }
+
+    .atouts-container { /* Sélectionne les cartes des atouts */
+        flex-direction: column; /* Place les cartes les unes sous les autres */
+    }
+
+    #formations ul { /* Sélectionne la liste des formations */
+        flex-direction: column; /* Place les formations verticalement */
+        align-items: center; /* Centre les formations */
+    }
+
+    #formations li { /* Sélectionne chaque formation */
+        width: 100%; /* Utilise la largeur disponible */
+        max-width: 400px; /* Empêche la carte d'être trop large */
+    }
+}

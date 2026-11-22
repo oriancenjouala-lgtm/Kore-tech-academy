@@ -195,5 +195,17 @@ footer p {
         max-width: 400px;
     }
 
+}
+@media (max-width: 768px) { /* S'applique aux téléphones */
+
+    nav { /* Sélectionne le menu */
+        display: none; /* Cache le menu par défaut */
+        flex-direction: column; /* Place les liens verticalement */
+        width: 100%; /* Utilise toute la largeur */
+    }
+
+    nav.menu-ouvert { /* Sélectionne le menu lorsqu'il est ouvert */
+        display: flex; /* Affiche le menu */
+    }
 
 }
