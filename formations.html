@@ -1,128 +1,35 @@
-<!DOCTYPE html>
-<html lang="fr">
-
-<head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Formations - Kore-Tech-Academy</title>
-
-    <link rel="stylesheet" href="CSS/style1.css">
-
-</head>
-
-<body>
-
-    <header>
-
-        <img src="IMAGES/2.jpg" alt="Logo Kore-Tech-Academy">
-<button class="menu-mobile">☰</button> <!-- Bouton qui ouvre le menu mobile -->
-        <nav>
-
-            <a href="index.html">Accueil</a>
-
-            <a href="formations.html">Formations</a>
-
-            <a href="entretien.html">Reserver un entretien</a>
-
-            <a href="A propos.html">A propos</a>
-
-            <a href="contact.html">Contact</a>
-
-        </nav>
-
-    </header>
-
-
-    <main>
-
-        <section class="page-introduction">
-
-            <h1>Nos formations</h1>
-
-            <p>
-                Découvrez nos différents domaines de formation
-                et développez vos compétences numériques.
-            </p>
-
-        </section>
-
-        <section class="formations-liste">
-
-    <div class="formation-card">
-        <h2>Développement informatique</h2>
-
-        <p>
-            Apprenez à créer des sites web, des applications
-            et à programmer avec différents langages.
-        </p>
-
-        <a href="entretien.html">En savoir plus</a>
-    </div>
-
-
-  
-<div class="formation-card"> <!-- Crée la deuxième carte -->
-
-    <h2>Bureautique</h2> <!-- Affiche le nom de la formation -->
-
-    <p> <!-- Commence la description -->
-        Apprenez à utiliser efficacement les outils
-        bureautiques pour vos études et votre travail.
-    </p> <!-- Termine la description -->
-
-    <a href="entretien.html">En savoir plus</a> <!-- Lien vers la page d'entretien -->
-
-</div> <!-- Termine la deuxième carte -->
-
-
-<div class="formation-card"> <!-- Crée la troisième carte -->
-
-    <h2>Réseau informatique</h2> <!-- Affiche le nom de la formation -->
-
-    <p> <!-- Commence la description -->
-        Découvrez les bases des réseaux informatiques,
-        leur fonctionnement et leur configuration.
-    </p> <!-- Termine la description -->
-
-    <a href="entretien.html">En savoir plus</a> <!-- Lien vers la page d'entretien -->
-
-</div> <!-- Termine la troisième carte -->
-
-
-<div class="formation-card"> <!-- Crée la quatrième carte -->
-
-    <h2>Design graphique</h2> <!-- Affiche le nom de la formation -->
-
-    <p> <!-- Commence la description -->
-        Développez vos compétences en création graphique
-        et en conception de supports visuels.
-    </p> <!-- Termine la description -->
-
-    <a href="entretien.html">En savoir plus</a> <!-- Lien vers la page d'entretien -->
-
-</div> <!-- Termine la quatrième carte -->
-</section>
-
-    </main>
-
-
-    <footer>
-
-        <p>© 2026 Kore-Teck Academy. Tous droits réservés.</p>
-
-        <p>
-            Téléphone : +237 6 XX XX XX XX
-        </p>
-
-        <p>
-            Email : contact@kore-teck-academy.com
-        </p>
-
-    </footer>
-<script src="JS/script.js"></script> <!-- Charge le JavaScript du menu -->
-</body>
-
-</html>
+<!DOCTYPE html> 
+<html lang="fr"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Formations | Kore-Teck Academy</title> 
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="CSS/style.css"> 
+</head> 
+<body> 
+    <header> 
+        <a href="index.html" aria-label="Retour à l'accueil"><img src="IMAGES/1.jpg" alt="Logo Kore-Teck Academy"></a> 
+        <button class="menu-mobile" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button> 
+        <nav aria-label="Navigation principale"><div id="minacc"><a href="index.html">Accueil</a><a href="formations.html#debut-formations" aria-current="page">Formations</a><a href="A propos.html">À propos</a><a href="contact.html">Contact</a></div><div><a href="entretien.html" class="re">Réserver un entretien →</a></div></nav> 
+    </header> 
+    <main> 
+        <section class="formations-section" id="debut-formations"> 
+            <div class="formations-entete"><p class="section-label">FORMATIONS</p><h2>Choisissez le domaine qui vous fera progresser.</h2><p>Des apprentissages conçus pour développer des compétences utiles, concrètes et applicables.</p></div> 
+            <div class="formations-liste"> 
+                <article class="formation-card"><span class="formation-icone icone-code" aria-hidden="true">&lt;/&gt;</span><h3>Développement informatique</h3><p>Apprenez à créer des sites web, des applications et à programmer avec différents langages.</p><a href="entretien.html">En savoir plus</a></article> 
+                <article class="formation-card"><span class="formation-icone icone-bureau" aria-hidden="true">▣</span><h3>Bureautique</h3><p>Maîtrisez les outils de traitement de texte, de tableur et de présentation pour vos études et votre travail.</p><a href="entretien.html">En savoir plus</a></article> 
+                <article class="formation-card"><span class="formation-icone icone-reseau" aria-hidden="true">◎</span><h3>Réseau informatique</h3><p>Découvrez les bases des réseaux, leur fonctionnement, leur configuration et leur administration.</p><a href="entretien.html">En savoir plus</a></article> 
+                <article class="formation-card"><span class="formation-icone icone-design" aria-hidden="true">✦</span><h3>Infographie et design</h3><p>Développez vos compétences en création graphique et en conception de supports visuels.</p><a href="entretien.html">En savoir plus</a></article> 
+                <article class="formation-card"><span class="formation-icone icone-maintenance" aria-hidden="true">⚙</span><h3>Maintenance informatique</h3><p>Familiarisez-vous avec le diagnostic, l'entretien et les opérations courantes de maintenance informatique.</p><a href="entretien.html">En savoir plus</a></article> 
+                <article class="formation-card"><span class="formation-icone icone-numerique" aria-hidden="true">◈</span><h3>Compétences numériques</h3><p>Renforcez votre maîtrise des outils et usages numériques utiles dans un environnement professionnel.</p><a href="entretien.html">En savoir plus</a></article> 
+            </div> 
+        </section> 
+    </main> 
+    <section class="cta-final" aria-label="Navigation de fin de page"><a class="cta-logo" href="index.html"><img src="IMAGES/1.jpg" alt="Logo Kore-Teck Academy"></a><nav class="cta-nav" aria-label="Navigation secondaire"><a href="index.html">Accueil</a><a href="formations.html#debut-formations">Formations</a><a href="A propos.html">À propos</a><a href="contact.html">Contact</a></nav><div class="cta-action"><a class="bouton-principal" href="entretien.html">Réserver un entretien →</a></div></section> 
+    <footer><p>© 2026 Kore-Teck Academy. Tous droits réservés.</p><p>Téléphone : +237 6 XX XX XX XX · Email : contact@kore-teck-academy.com</p></footer> 
+    <script src="JS/script.js" defer></script> 
+</body> 
+</html> 

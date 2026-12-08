@@ -1,132 +1,41 @@
-<!DOCTYPE html> <!-- Indique que nous utilisons HTML5 -->
-
-<html lang="fr"> <!-- Indique que la page est en français -->
-
-<head> <!-- Contient les informations de la page -->
-
-    <meta charset="UTF-8"> <!-- Permet d'afficher correctement les accents -->
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Rend la page adaptée aux téléphones -->
-
-    <title>Réserver un entretien - Kore-Tech-Academy</title> <!-- Titre affiché dans l'onglet -->
-
-    <link rel="stylesheet" href="CSS/style1.css"> <!-- Relie la page à notre fichier CSS -->
-
-</head>
-
-<body> <!-- Contient tout ce qui est visible sur la page -->
-
-    <header> <!-- Contient le logo et le menu -->
-
-        <img src="IMAGES/2.jpg" alt="Logo Kore-Tech-Academy"> <!-- Affiche le logo -->
-<button class="menu-mobile">☰</button> <!-- Bouton du menu mobile -->
-        <nav> <!-- Contient les liens de navigation -->
-
-            <a href="index.html">Accueil</a> <!-- Lien vers l'accueil -->
-
-            <a href="formations.html">Formations</a> <!-- Lien vers les formations -->
-
-            <a href="entretien.html">Réserver un entretien</a> <!-- Lien vers cette page -->
-
-            <a href="A propos.html">À propos</a> <!-- Lien vers la page À propos -->
-
-            <a href="contact.html">Contact</a> <!-- Lien vers la page Contact -->
-
-        </nav>
-
-    </header>
-
-    <main> <!-- Contient le contenu principal -->
-
-        <section class="page-introduction"> <!-- Présentation de la page -->
-
-            <h1>Réserver un entretien</h1> <!-- Titre principal -->
-
-            <p>Remplissez le formulaire pour demander un entretien avec notre équipe.</p> <!-- Explication -->
-
-        </section>
-        <section class="reservation"> <!-- Contient le formulaire de réservation -->
-
-    <h2>Demander un entretien</h2> <!-- Titre du formulaire -->
-
-    <form> <!-- Commence le formulaire -->
-
-        <label for="nom">Nom complet</label> <!-- Texte qui indique le champ du nom -->
-        <input type="text" id="nom" name="nom" placeholder="Entrez votre nom"> <!-- Champ pour saisir le nom -->
-
-        <label for="email">Adresse email</label> <!-- Texte qui indique le champ email -->
-        <input type="email" id="email" name="email" placeholder="Entrez votre email"> <!-- Champ pour saisir l'email -->
-
-        <label for="telephone">Téléphone</label> <!-- Texte qui indique le champ téléphone -->
-        <label for="telephone">Téléphone</label> <!-- Texte qui indique le champ téléphone -->
-<label for="telephone">Téléphone</label> <!-- Texte qui indique le champ téléphone -->
-
-<div class="telephone-input"> <!-- Contient l'indicatif et le numéro -->
-
-    <span>+237</span> <!-- Affiche l'indicatif du Cameroun -->
-
-    <input
-        type="tel"
-        id="telephone"
-        name="telephone"
-        placeholder="612345678"
-        pattern="[0-9]{9}"
-        maxlength="9"
-        minlength="9"
-        required
-    > <!-- L'utilisateur saisit uniquement les 9 chiffres -->
-
-</div>
-        <label for="formation">Domaine de formation</label> <!-- Texte qui indique le choix de formation -->
-
-        <select id="formation" name="formation"> <!-- Liste permettant de choisir une formation -->
-
-            <option value="">Choisissez une formation</option> <!-- Première option -->
-
-            <option value="developpement">Développement informatique</option> <!-- Option développement -->
-
-            <option value="bureautique">Bureautique</option> <!-- Option bureautique -->
-
-            <option value="reseau">Réseau informatique</option> <!-- Option réseau -->
-
-            <option value="design">Design graphique</option> <!-- Option design -->
-
-        </select>
-
-        <label for="parcours">Type de parcours</label> <!-- Texte qui indique le choix du parcours -->
-
-        <select id="parcours" name="parcours"> <!-- Liste des types de parcours -->
-
-            <option value="">Choisissez un parcours</option> <!-- Première option -->
-
-            <option value="standard">Parcours standard</option> <!-- Parcours standard -->
-
-            <option value="carte">Formation à la carte</option> <!-- Formation adaptée aux besoins -->
-
-        </select>
-
-        <label for="message">Message</label> <!-- Texte qui indique la zone de message -->
-
-        <textarea id="message" name="message" placeholder="Expliquez votre besoin"></textarea> <!-- Zone pour écrire un message -->
-
-        <button type="submit">Envoyer la demande</button> <!-- Bouton d'envoi -->
-
-    </form> <!-- Fin du formulaire -->
-
-</section> <!-- Fin de la section réservation -->
-
-    </main>
-
-    <footer> <!-- Pied de page -->
-
-        <p>© 2026 Kore-Teck Academy. Tous droits réservés.</p> <!-- Copyright -->
-
-        <p>Téléphone : +237 6 XX XX XX XX</p> <!-- Numéro de téléphone -->
-
-        <p>Email : contact@kore-teck-academy.com</p> <!-- Adresse email -->
-
-    </footer>
-<script src="JS/script.js"></script> <!-- Charge le JavaScript du menu -->
-</body>
-
-</html>
+<!DOCTYPE html> 
+<html lang="fr"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Réserver un entretien | Kore-Teck Academy</title> 
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="CSS/style.css"> 
+</head> 
+<body> 
+    <header> 
+        <a href="index.html" aria-label="Retour à l'accueil"><img src="IMAGES/1.jpg" alt="Logo Kore-Teck Academy"></a> 
+        <button class="menu-mobile" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button> 
+        <nav aria-label="Navigation principale"><div id="minacc"><a href="index.html">Accueil</a><a href="formations.html#debut-formations">Formations</a><a href="A propos.html">À propos</a><a href="contact.html">Contact</a></div><div><a href="entretien.html" class="re" aria-current="page">Réserver un entretien →</a></div></nav> 
+    </header> 
+    <main class="page-claire"> 
+        <div class="page-introduction"><p class="section-label">RÉSERVER UN ENTRETIEN</p><h1>Parlons de votre projet.</h1><p>Complétez les informations ci-dessous. Notre équipe pourra mieux comprendre votre besoin et votre objectif de formation.</p></div> 
+        <section class="reservation" aria-labelledby="titre-formulaire"> 
+            <h2 id="titre-formulaire">Demander un entretien</h2> 
+            <p class="form-intro">Les champs marqués sont nécessaires pour traiter votre demande.</p> 
+            <form id="form-entretien" novalidate> 
+                <div class="form-grid"> 
+                    <div class="champ"><label for="nom">Nom complet *</label><input type="text" id="nom" name="nom" placeholder="Ex. : Alex M. Ngono" autocomplete="name" required></div> 
+                    <div class="champ"><label for="email">Adresse email *</label><input type="email" id="email" name="email" placeholder="vous@exemple.com" autocomplete="email" required></div> 
+                    <div class="champ"><label for="telephone">Téléphone mobile *</label><div class="telephone-input"><span class="telephone-prefix">+237</span><input type="tel" id="telephone" name="telephone" placeholder="6XXXXXXXX" inputmode="numeric" pattern="6[0-9]{8}" minlength="9" maxlength="9" autocomplete="tel-national" required></div></div> 
+                    <div class="champ"><label for="domaine">Domaine de formation *</label><select id="domaine" name="domaine" required><option value="">Choisissez un domaine</option><option value="developpement">Développement informatique</option><option value="bureautique">Bureautique</option><option value="reseau">Réseau informatique</option><option value="infographie">Infographie et design</option><option value="maintenance">Maintenance informatique</option><option value="autre">Autre / à préciser</option></select></div> 
+                    <div class="champ champ-large"><span class="label-groupe">Type de parcours *</span><div class="parcours-options"><label class="option-parcours"><input type="radio" name="parcours" value="standard" required> Parcours standard</label><label class="option-parcours"><input type="radio" name="parcours" value="carte" required> Formation à la carte</label></div></div> 
+                    <div class="champ champ-large"><label for="message">Votre objectif ou votre message</label><textarea id="message" name="message" placeholder="Parlez-nous de votre niveau, de vos objectifs ou de vos disponibilités..."></textarea></div> 
+                </div> 
+                <button class="form-submit" type="submit">Envoyer ma demande →</button> 
+                <div id="form-message" class="form-message" role="status" aria-live="polite"></div> 
+            </form> 
+        </section> 
+    </main> 
+    <section class="cta-final" aria-label="Navigation de fin de page"><a class="cta-logo" href="index.html"><img src="IMAGES/1.jpg" alt="Logo Kore-Teck Academy"></a><nav class="cta-nav" aria-label="Navigation secondaire"><a href="index.html">Accueil</a><a href="formations.html#debut-formations">Formations</a><a href="A propos.html">À propos</a><a href="contact.html">Contact</a></nav><div class="cta-action"><a class="bouton-principal" href="entretien.html">Réserver un entretien →</a></div></section> 
+    <footer><p>© 2026 Kore-Teck Academy. Tous droits réservés.</p><p>Téléphone : +237 6 XX XX XX XX · Email : contact@kore-teck-academy.com</p></footer> 
+    <script src="JS/script.js" defer></script> 
+</body> 
+</html> 

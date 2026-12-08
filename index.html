@@ -1,107 +1,119 @@
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=, initial-scale=1.0">
-    <title>Kore-Tech-Academy</title>
-    <link rel="stylesheet" href="CSS/style.css">
-</head>
-
-<body>
-    <header><!-- c'est la partie superieur de notre site  qui va contenir le logo-->
-        <img src="IMAGES/2.jpg" alt="logo Kore-Tech-Academy">
-        <!-- sous le menu nous alloons creer une zone de navigation, qui va nous permettre de regrouper les liens qui vont permettre au visiteur de naviguer sous le site-->
-         <button class="menu-mobile">☰</button> <!-- Bouton du menu mobile -->
-        <nav>
-            <a href="index.html">Accueil</a>
-            <a href="formations.html">Formations</a>
-            <a href="entretien.html">Reserver un entretien</a>
-            <a href="A propos.html">A propos</a>
-            <a href="contact.html">contact</a>
-        </nav>
-    </header>
-    <main>
-        <!-- apres le header pour la page principale-->
-        <section id="accueil">
-            <!-- une section represente une partie de notre contenu-->
-            <h1> Bienvenue a Kore-Tech-Academy</h1>
-            <p> Kore-Tech-Academy est un centre de formation dedie au developpemnt des competences numeriques.</p>
-            <a href="entretien.html">Reserver un entretien</a>
-        </section>
-
-        <section id="atouts">
-            <h2>Nos atouts</h2>
-            <div class="atouts-container">
-                <div class="atout">
-                    <h3> Formation pratique</h3>
-                    <p> Des formations orientees vars la pratique et le developpemnt des competences</p>
-                </div>
-
-                <div class="atout">
-                    <h3> Plusieurs domaines</h3>
-                    <p>
-                        Des formations dans differents domaines du numeriques et de l'informatique
-                    </p>
-                </div>
-
-                <div class="atout">
-                    <h3>Parcours adaptés</h3>
-                    <p>
-                        Des parcours standards ou adaptés aux besoins de chaque apprenant.
-                    </p>
-                </div>
-            </div>
-        </section>
-        <section id="formations">
-            <h2> Nos formations</h2>
-            <p> Decouvrez nos principaux domaines de formations </p>
-            <ul>
-                <li>Developpement informatique</li>
-                <li> Bureautique</li>
-                <li> Reseau informatique</li>
-                <li>Design graphique</li>
-            </ul>
-            <section id="pourquoi nous">
-                <h2> pourquoi choisir la Kore-Tech-Academy ?</h2>
-                <p> Nous mettons l'accent sur la pratique ,l'accompagnement et l'adaptation des formations aux besoins
-                    des apprenants</p>
-                   
-                
-  </section>
-  <section id="pourquoi-nous">
-    <h2>Pourquoi choisir Kore-Teck Academy ?</h2>
-
-    <p>
-        Nous mettons l'accent sur la pratique, l'accompagnement
-        et l'adaptation des formations aux besoins des apprenants.
-    </p>
-
-    <a href="reservation.html" class="bouton-entretien">
-    Réserver un entretien
-</a>
-
-</section>
-            </section>
-        
-  </section>
-    </main>
-    <footer>
-
-        <p>© 2026 Kore-Teck Academy. Tous droits réservés.</p>
-
-        <p>
-            Téléphone : +237 6 XX XX XX XX
-        </p>
-
-        <p>
-            Email : contact@kore-teck-academy.com
-        </p>
-
-    </footer>
-
-    <script src="JS/script.js"></script> <!-- Charge JavaScript -->
-
-</body>
-
-
-</html>
+<!DOCTYPE html> 
+<html lang="fr"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <meta name="description" content="Kore-Teck Academy : développez vos compétences numériques grâce à une formation pratique et un accompagnement adapté."> 
+    <title>Accueil | Kore-Teck Academy</title> 
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="CSS/style.css"> 
+</head> 
+<body> 
+    <header> 
+        <a href="index.html" aria-label="Retour à l'accueil"><img src="IMAGES/1.jpg" alt="Logo Kore-Teck Academy"></a> 
+        <button class="menu-mobile" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button> 
+        <nav aria-label="Navigation principale"> 
+            <div id="minacc"> 
+                <a href="index.html" aria-current="page">Accueil</a> 
+                <a href="formations.html#debut-formations">Formations</a> 
+                <a href="A propos.html">À propos</a> 
+                <a href="contact.html">Contact</a> 
+            </div> 
+            <div><a href="entretien.html" class="re">Réserver un entretien →</a></div> 
+        </nav> 
+    </header> 
+    <main> 
+        <div class="align"> 
+            <section class="accueil" aria-labelledby="titre-accueil"> 
+                <div class="stxt"><span class="lo"></span><p>Formation professionnelle · 100 % pratique</p></div> 
+                <div class="htxt"><h1 id="titre-accueil">Élevez votre <br>savoir-faire<br> au <br>niveau des <span>exigences<br> professionnelles.</span></h1></div> 
+                <div class="ptxt">Avec Kore-Teck Academy, donnez une nouvelle dimension à vos compétences grâce à une formation axée sur la pratique, la maîtrise et l’évolution dans les métiers du numérique.</div> 
+                <div class="accueil-actions"> 
+                    <a class="bouton-principal" href="formations.html#debut-formations">Découvrir nos formations</a> 
+                    <a class="bouton-secondaire" href="entretien.html">Réserver un entretien</a> 
+                </div> 
+                <div class="composition" aria-label="Les atouts de Kore-Teck Academy"> 
+                    <div class="cercles-animation"> 
+                        <div class="orbite orbite-orange"><span class="point-orange"></span></div> 
+                        <div class="orbite orbite-violette"><span class="point-violet"></span></div> 
+                    </div> 
+                    <div class="carte-flottante carte-1"><img src="IMAGES/a.png" alt="" class="logo-atout"><h3>Formation pratique</h3></div> 
+                    <div class="carte-flottante carte-2"><img src="IMAGES/d1[1].png" alt="" class="logo-atout"><h3>Plusieurs domaines</h3></div> 
+                    <div class="carte-flottante carte-3"><img src="IMAGES/b.png" alt="" class="logo-atout"><h3>Parcours adaptés</h3></div> 
+                    <div class="carte-flottante carte-4"><img src="IMAGES/c.png" alt="" class="logo-atout"><h3>Accompagnement</h3></div> 
+                </div> 
+            </section> 
+            <section class="advantages" id="atouts" aria-labelledby="titre-atouts"> 
+                <div class="advantages-container"> 
+                    <div class="advantages-intro"> 
+                        <p class="advantages-label">ATOUTS</p> 
+                        <h2 id="titre-atouts">Une formation pensée pour <span>progresser.</span></h2> 
+                        <p class="advantages-description">Notre objectif est de proposer une expérience claire, pratique et adaptée au niveau et au projet de chaque apprenant.</p> 
+                    </div> 
+                    <div class="advantages-list"> 
+                        <article class="advantage-item"><span class="advantage-check">✓</span><div><h3>Une approche orientée compétences</h3><p>Comprenez, pratiquez et développez une véritable autonomie dans l’utilisation des outils numériques.</p></div></article> 
+                        <article class="advantage-item"><span class="advantage-check">✓</span><div><h3>Un apprentissage pratique</h3><p>Mettez vos connaissances en application à travers des exercices et des situations concrètes.</p></div></article> 
+                        <article class="advantage-item"><span class="advantage-check">✓</span><div><h3>Des parcours adaptés</h3><p>Progressez selon votre niveau, vos objectifs et votre projet de formation.</p></div></article> 
+                        <article class="advantage-item"><span class="advantage-check">✓</span><div><h3>Une ouverture vers les métiers du numérique</h3><p>Développement, bureautique, réseaux, infographie et autres compétences numériques : notre offre s’inscrit dans un environnement technologique en constante évolution.</p></div></article> 
+                    </div> 
+                </div> 
+            </section> 
+        </div> 
+        <section class="formations-section" id="formations" aria-labelledby="titre-formations"> 
+            <div class="formations-entete"> 
+                <p class="section-label">FORMATIONS</p> 
+                <h2 id="titre-formations">Développez des compétences qui vous font avancer.</h2> 
+                <p>Découvrez nos domaines de formation et construisez un parcours en accord avec vos ambitions.</p> 
+            </div> 
+            <div class="formations-liste"> 
+                <article class="formation-card"><span class="formation-icone icone-code" aria-hidden="true">&lt;/&gt;</span><h3>Développement informatique</h3><p>Apprenez à concevoir des sites web, des applications et à programmer avec différents langages.</p><a href="entretien.html">En savoir plus</a></article> 
+                <article class="formation-card"><span class="formation-icone icone-bureau" aria-hidden="true">▣</span><h3>Bureautique</h3><p>Maîtrisez les outils bureautiques utiles à vos études, à votre organisation et à votre activité professionnelle.</p><a href="entretien.html">En savoir plus</a></article> 
+                <article class="formation-card"><span class="formation-icone icone-reseau" aria-hidden="true">◎</span><h3>Réseau informatique</h3><p>Découvrez le fonctionnement des réseaux, leur configuration et les notions essentielles de leur administration.</p><a href="entretien.html">En savoir plus</a></article> 
+                <article class="formation-card"><span class="formation-icone icone-design" aria-hidden="true">✦</span><h3>Infographie et design</h3><p>Développez votre créativité et apprenez à concevoir des supports visuels clairs et professionnels.</p><a href="entretien.html">En savoir plus</a></article> 
+            </div> 
+        </section> 
+        <section class="apropos-fond" id="A-propos"> 
+            <div class="apropos-entete"> 
+                <p class="section-label">NOTRE ENGAGEMENT</p> 
+                <h2>Former. Accompagner. <span>Faire évoluer.</span></h2> 
+                <p>Notre mission est de permettre à chaque apprenant de transformer son potentiel en compétences concrètes, grâce à une approche pédagogique qui associe connaissances, pratique et accompagnement.</p> 
+                <a class="bouton-principal" href="A propos.html">Découvrir notre histoire</a> 
+            </div> 
+        </section> 
+        <section class="page-claire contact-zone" id="contact" aria-labelledby="titre-contact"> 
+            <div class="contact-layout"> 
+                <div class="contact-copy"> 
+                    <p class="section-label">CONTACT</p> 
+                    <h1 id="titre-contact">Parlons de votre <span>projet.</span></h1> 
+                    <p>Une question sur une formation, un parcours ou une inscription ? Notre équipe est là pour vous orienter.</p> 
+                    <a class="bouton-principal" href="entretien.html">Réserver un entretien →</a> 
+                </div> 
+                <div class="contact-info"> 
+                    <h2>NOS COORDONNÉES</h2> 
+                    <div class="contact-ligne"> 
+                        <span class="contact-icone" aria-hidden="true">⌖</span> 
+                        <div><h3>Adresse</h3><p>Bafoussam, Cameroun</p></div> 
+                    </div> 
+                    <div class="contact-ligne"> 
+                        <span class="contact-icone" aria-hidden="true">✉</span> 
+                        <div><h3>E-mail</h3><p>contact@kore-teck-academy.com</p></div> 
+                    </div> 
+                    <div class="contact-ligne"> 
+                        <span class="contact-icone" aria-hidden="true">☎</span> 
+                        <div><h3>Téléphone</h3><p>+237 6 XX XX XX XX</p></div> 
+                    </div> 
+                </div> 
+            </div> 
+        </section> 
+    </main> 
+    <section class="cta-final" aria-label="Navigation de fin de page"> 
+        <a class="cta-logo" href="index.html"><img src="IMAGES/1.jpg" alt="Logo Kore-Teck Academy"></a> 
+        <nav class="cta-nav" aria-label="Navigation secondaire"><a href="index.html">Accueil</a><a href="formations.html#debut-formations">Formations</a><a href="A propos.html">À propos</a><a href="contact.html">Contact</a></nav> 
+        <div class="cta-action"><a class="bouton-principal" href="entretien.html">Réserver un entretien →</a></div> 
+    </section> 
+    <footer><p>© 2026 Kore-Teck Academy. Tous droits réservés.</p><p>Téléphone : +237 6 XX XX XX XX · Email : contact@kore-teck-academy.com</p></footer> 
+    <script src="JS/script.js" defer></script> 
+</body> 
+</html> 

@@ -1,94 +1,49 @@
-<!DOCTYPE html> <!-- Indique que nous utilisons HTML5 -->
-
-<html lang="fr"> <!-- Indique que la page est en français -->
-
-<head> <!-- Contient les informations de la page -->
-
-    <meta charset="UTF-8"> <!-- Permet d'afficher correctement les accents -->
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adapte la page aux téléphones -->
-
-    <title>Contact - Kore-Tech-Academy</title> <!-- Titre de la page -->
-
-    <link rel="stylesheet" href="CSS/style1.css"> <!-- Relie la page au fichier CSS -->
-
-</head>
-
-<body> <!-- Contient le contenu visible -->
-
-    <header> <!-- En-tête du site -->
-
-        <img src="IMAGES/2.jpg" alt="Logo Kore-Tech-Academy"> <!-- Affiche le logo -->
-<button class="menu-mobile">☰</button> <!-- Bouton du menu mobile -->
-        <nav> <!-- Menu de navigation -->
-
-            <a href="index.html">Accueil</a> <!-- Lien vers l'accueil -->
-
-            <a href="formations.html">Formations</a> <!-- Lien vers les formations -->
-
-            <a href="entretien.html">Réserver un entretien</a> <!-- Lien vers la réservation -->
-
-            <a href="A propos.html">À propos</a> <!-- Lien vers la page À propos -->
-
-            <a href="contact.html">Contact</a> <!-- Lien vers la page Contact -->
-
-        </nav>
-
-    </header>
-
-    <main> <!-- Contenu principal -->
-
-        <section class="page-introduction"> <!-- Introduction de la page -->
-
-            <h1>Contactez-nous</h1> <!-- Titre principal -->
-
-            <p>Nous sommes à votre disposition pour répondre à vos questions.</p> <!-- Texte d'introduction -->
-
-        </section>
-
-        <section class="contact-section"> <!-- Section contenant les informations -->
-
-            <div class="contact-info"> <!-- Bloc des informations de contact -->
-
-                <h2>Nos coordonnées</h2> <!-- Titre du bloc -->
-
-                <p><strong>Adresse :</strong> Bafoussam, Cameroun</p> <!-- Adresse -->
-
-                <p><strong>Téléphone :</strong> +237 6 XX XX XX XX</p> <!-- Téléphone -->
-
-                <p><strong>Email :</strong> contact@kore-teck-academy.com</p> <!-- Email -->
-
-            </div>
-
-            <div class="contact-message"> <!-- Bloc de présentation -->
-
-                <h2>Besoin d'informations ?</h2> <!-- Titre -->
-
-                <p>
-                    Vous souhaitez en savoir plus sur nos formations,
-                    nos parcours ou nos conditions d'inscription ?
-                </p> <!-- Message -->
-
-                <a href="entretien.html" id="boutonentre">
-                    Réserver un entretien
-                </a> <!-- Bouton vers la réservation -->
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <footer> <!-- Pied de page -->
-
-        <p>© 2026 Kore-Teck Academy. Tous droits réservés.</p> <!-- Copyright -->
-
-        <p>Téléphone : +237 6 XX XX XX XX</p> <!-- Téléphone -->
-
-        <p>Email : contact@kore-teck-academy.com</p> <!-- Email -->
-
-    </footer>
-<script src="JS/script.js"></script> <!-- Charge le JavaScript du menu -->
-</body>
-
-</html>
+<!DOCTYPE html> 
+<html lang="fr"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Contact | Kore-Teck Academy</title> 
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="CSS/style.css"> 
+</head> 
+<body> 
+    <header> 
+        <a href="index.html" aria-label="Retour à l'accueil"><img src="IMAGES/1.jpg" alt="Logo Kore-Teck Academy"></a> 
+        <button class="menu-mobile" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button> 
+        <nav aria-label="Navigation principale"><div id="minacc"><a href="index.html">Accueil</a><a href="formations.html#debut-formations">Formations</a><a href="A propos.html">À propos</a><a href="contact.html" aria-current="page">Contact</a></div><div><a href="entretien.html" class="re">Réserver un entretien →</a></div></nav> 
+    </header> 
+    <main> 
+        <section class="page-claire contact-zone" id="contact" aria-labelledby="titre-contact"> 
+            <div class="contact-layout"> 
+                <div class="contact-copy"> 
+                    <p class="section-label">CONTACT</p> 
+                    <h1 id="titre-contact">Parlons de votre <span>projet.</span></h1> 
+                    <p>Une question sur une formation, un parcours ou une inscription ? Notre équipe est là pour vous orienter.</p> 
+                    <a class="bouton-principal" href="entretien.html">Réserver un entretien →</a> 
+                </div> 
+                <div class="contact-info"> 
+                    <h2>NOS COORDONNÉES</h2> 
+                    <div class="contact-ligne"> 
+                        <span class="contact-icone" aria-hidden="true">⌖</span> 
+                        <div><h3>Adresse</h3><p>Bafoussam, Cameroun</p></div> 
+                    </div> 
+                    <div class="contact-ligne"> 
+                        <span class="contact-icone" aria-hidden="true">✉</span> 
+                        <div><h3>E-mail</h3><p>contact@kore-teck-academy.com</p></div> 
+                    </div> 
+                    <div class="contact-ligne"> 
+                        <span class="contact-icone" aria-hidden="true">☎</span> 
+                        <div><h3>Téléphone</h3><p>+237 6 XX XX XX XX</p></div> 
+                    </div> 
+                </div> 
+            </div> 
+        </section> 
+    </main> 
+    <section class="cta-final" aria-label="Navigation de fin de page"><a class="cta-logo" href="index.html"><img src="IMAGES/1.jpg" alt="Logo Kore-Teck Academy"></a><nav class="cta-nav" aria-label="Navigation secondaire"><a href="index.html">Accueil</a><a href="formations.html#debut-formations">Formations</a><a href="A propos.html">À propos</a><a href="contact.html">Contact</a></nav><div class="cta-action"><a class="bouton-principal" href="entretien.html">Réserver un entretien →</a></div></section> 
+    <footer><p>© 2026 Kore-Teck Academy. Tous droits réservés.</p><p>Téléphone : +237 6 XX XX XX XX · Email : contact@kore-teck-academy.com</p></footer> 
+    <script src="JS/script.js" defer></script> 
+</body> 
+</html> 

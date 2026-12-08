@@ -1,120 +1,67 @@
-<!DOCTYPE html> <!-- Indique que nous utilisons HTML5 -->
-
-<html lang="fr"> <!-- Indique que la page est en français -->
-
-<head> <!-- Contient les informations de la page -->
-
-    <meta charset="UTF-8"> <!-- Permet d'afficher correctement les accents -->
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Permet à la page de s'adapter aux écrans des téléphones -->
-
-    <title>À propos - Kore-Tech-Academy</title>
-    <!-- Définit le titre qui apparaît dans l'onglet du navigateur -->
-
-    <link rel="stylesheet" href="CSS/style1.css">
-    <!-- Relie cette page à notre fichier CSS -->
-
-</head> <!-- Termine la partie head -->
-
-
-<body> <!-- Contient tout ce qui sera visible sur la page -->
-
-    <header> <!-- Crée la partie supérieure du site -->
-
-        <img src="IMAGES/2.jpg" alt="Logo Kore-Tech-Academy">
-        <!-- Affiche le logo de Kore-Tech-Academy -->
-<button class="menu-mobile">☰</button> <!-- Bouton du menu mobile -->
-        <nav> <!-- Contient le menu de navigation -->
-
-            <a href="index.html">Accueil</a>
-            <!-- Lien vers la page d'accueil -->
-
-            <a href="formations.html">Formations</a>
-            <!-- Lien vers la page des formations -->
-
-            <a href="entretien.html">Reserver un entretien</a>
-            <!-- Lien vers la page de réservation -->
-
-            <a href="A propos.html">A propos</a>
-            <!-- Lien vers la page actuelle -->
-
-            <a href="contact.html">Contact</a>
-            <!-- Lien vers la page de contact -->
-
-        </nav> <!-- Termine le menu -->
-
-    </header> <!-- Termine l'en-tête -->
-
-
-    <main> <!-- Contient le contenu principal de la page -->
-<section class="apropos-section"> <!-- Crée une nouvelle partie pour présenter notre vision -->
-
-    <h2>Notre vision</h2> <!-- Affiche le titre de la vision -->
-
-    <p>
-        Notre vision est de contribuer au développement des
-        compétences numériques en offrant une formation de qualité.
-    </p>
-    <!-- Présente l'objectif que Kore-Tech-Academy souhaite atteindre -->
-
-    <p>
-        Nous souhaitons préparer nos apprenants à mieux répondre
-        aux exigences du monde professionnel et technologique.
-    </p>
-    <!-- Explique le résultat que nous voulons apporter aux apprenants -->
-
-</section> <!-- Termine la section Notre vision -->
-
-<section class="equipe"> <!-- Crée la partie qui présente l'équipe -->
-
-    <h2>Notre équipe</h2> <!-- Affiche le titre de la partie -->
-
-    <div class="equipe-container"> <!-- Regroupe les membres de l'équipe -->
-
-        <div class="membre"> <!-- Crée la carte d'un membre -->
-
-            <h3>Formateurs</h3> <!-- Affiche le rôle du membre -->
-
-            <p>
-                Des formateurs passionnés qui accompagnent
-                les apprenants dans leur parcours.
-            </p>
-            <!-- Présente le rôle des formateurs -->
-
-        </div> <!-- Termine la carte du membre -->
-
-
-        <div class="membre"> <!-- Crée une deuxième carte -->
-
-            <h3>Équipe pédagogique</h3> <!-- Affiche le rôle de l'équipe -->
-
-            <p>
-                Une équipe qui veille à proposer des formations
-                adaptées aux besoins des apprenants.
-            </p>
-            <!-- Présente le rôle de l'équipe pédagogique -->
-
-        </div> <!-- Termine la deuxième carte -->
-
-    </div> <!-- Termine le groupe des membres -->
-
-</section> <!-- Termine la section Notre équipe -->
-</main> <!-- Termine le contenu principal -->
-
-    <footer> <!-- Contient le bas de la page -->
-
-        <p>© 2026 Kore-Teck Academy. Tous droits réservés.</p>
-        <!-- Affiche le copyright -->
-
-        <p>Téléphone : +237 6 XX XX XX XX</p>
-        <!-- Affiche le numéro de téléphone -->
-
-        <p>Email : contact@kore-teck-academy.com</p>
-        <!-- Affiche l'adresse email -->
-
-    </footer> <!-- Termine le pied de page -->
-<script src="JS/script.js"></script> <!-- Charge le JavaScript du menu -->
-</body> <!-- Termine le contenu visible -->
-
-</html> <!-- Termine le document HTML -->
+<!DOCTYPE html> 
+<html lang="fr"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>À propos | Kore-Teck Academy</title> 
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="CSS/style.css"> 
+</head> 
+<body> 
+    <header> 
+        <a href="index.html" aria-label="Retour à l'accueil"><img src="IMAGES/1.jpg" alt="Logo Kore-Teck Academy"></a> 
+        <button class="menu-mobile" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button> 
+        <nav aria-label="Navigation principale"><div id="minacc"><a href="index.html">Accueil</a><a href="formations.html#debut-formations">Formations</a><a href="A propos.html" aria-current="page">À propos</a><a href="contact.html">Contact</a></div><div><a href="entretien.html" class="re">Réserver un entretien →</a></div></nav> 
+    </header> 
+    <main> 
+        <section class="apropos-fond" id="apropos" aria-labelledby="titre-apropos"> 
+            <div class="apropos-entete apropos-entete-gauche"> 
+                <p class="section-label">À PROPOS</p> 
+                <h1 id="titre-apropos">Comprendre Kore-Teck <span>Academy.</span></h1> 
+                <p>Découvrez notre approche, notre engagement et les personnes qui accompagnent les apprenants.</p> 
+            </div> 
+            <div class="apropos-grille"> 
+                <article class="histoire-card"> 
+                    <p class="apropos-surtitre">KORE-TECK ACADEMY</p> 
+                    <h2>Notre histoire</h2> 
+                    <p>Kore-Teck Academy est un centre de formation dédié au développement des compétences numériques. Son ambition est de proposer un cadre d’apprentissage où les connaissances prennent tout leur sens à travers la pratique, l’accompagnement et la progression de chaque apprenant.</p> 
+                    <div class="histoire-signature"><span></span> Former. Accompagner. Faire évoluer.</div> 
+                </article> 
+                <div class="apropos-colonne"> 
+                    <article class="apropos-info"> 
+                        <p class="apropos-surtitre">01 / NOTRE ENGAGEMENT</p> 
+                        <h2>Notre <span>mission</span></h2> 
+                        <p>Permettre à chaque apprenant de transformer son potentiel en compétences concrètes, grâce à une approche pédagogique qui associe connaissances, pratique et accompagnement.</p> 
+                    </article> 
+                    <article class="apropos-info"> 
+                        <p class="apropos-surtitre">02 / NOTRE AMBITION</p> 
+                        <h2>Notre <span>vision</span></h2> 
+                        <p>Accompagner les apprenants dans le développement de compétences utiles, durables et adaptées à leurs études comme à leur avenir professionnel.</p> 
+                    </article> 
+                    <section class="equipe" aria-labelledby="titre-equipe"> 
+                        <p class="apropos-surtitre">03 / LES PERSONNES QUI VOUS ACCOMPAGNENT</p> 
+                        <h2 id="titre-equipe">Notre <span>équipe</span></h2> 
+                        <div class="equipe-container"> 
+                            <article class="membre"> 
+                                <span class="membre-icone" aria-hidden="true">✦</span> 
+                                <h3>Les formateurs</h3> 
+                                <p>Des formateurs chargés de transmettre les connaissances et d’accompagner les apprenants dans leur parcours.</p> 
+                            </article> 
+                            <article class="membre"> 
+                                <span class="membre-icone" aria-hidden="true">◈</span> 
+                                <h3>Équipe pédagogique</h3> 
+                                <p>Une équipe attentive à l’organisation, au suivi des apprenants et à l’adaptation des formations.</p> 
+                            </article> 
+                        </div> 
+                    </section> 
+                </div> 
+            </div> 
+        </section> 
+    </main> 
+    <section class="cta-final" aria-label="Navigation de fin de page"><a class="cta-logo" href="index.html"><img src="IMAGES/1.jpg" alt="Logo Kore-Teck Academy"></a><nav class="cta-nav" aria-label="Navigation secondaire"><a href="index.html">Accueil</a><a href="formations.html#debut-formations">Formations</a><a href="A propos.html">À propos</a><a href="contact.html">Contact</a></nav><div class="cta-action"><a class="bouton-principal" href="entretien.html">Réserver un entretien →</a></div></section> 
+    <footer><p>© 2026 Kore-Teck Academy. Tous droits réservés.</p><p>Téléphone : +237 6 XX XX XX XX · Email : contact@kore-teck-academy.com</p></footer> 
+    <script src="JS/script.js" defer></script> 
+</body> 
+</html> 
