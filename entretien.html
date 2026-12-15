@@ -10,11 +10,11 @@
     <link rel="stylesheet" href="CSS/style.css"> 
 </head> 
 <body> 
-    <header> 
-        <a href="index.html" aria-label="Retour à l'accueil"><img src="IMAGES/1.jpg" alt="Logo Kore-Teck Academy"></a> 
-        <button class="menu-mobile" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button> 
-        <nav aria-label="Navigation principale"><div id="minacc"><a href="index.html">Accueil</a><a href="formations.html#debut-formations">Formations</a><a href="A propos.html">À propos</a><a href="contact.html">Contact</a></div><div><a href="entretien.html" class="re" aria-current="page">Réserver un entretien →</a></div></nav> 
-    </header> 
+    <header class="site-header">
+    <a href="index.html" aria-label="Retour à l'accueil"><img src="IMAGES/1.jpg" alt="Logo Kore-Teck Academy"></a>
+    <button class="menu-mobile" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Navigation principale"><div id="minacc"><a href="index.html">Accueil</a><a href="formations.html">Formations</a><a href="A propos.html">À propos</a><a href="blog.html">Blog</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a></div><div><a href="entretien.html" class="re">Réserver un entretien →</a></div></nav>
+</header> 
     <main class="page-claire"> 
         <div class="page-introduction"><p class="section-label">RÉSERVER UN ENTRETIEN</p><h1>Parlons de votre projet.</h1><p>Complétez les informations ci-dessous. Notre équipe pourra mieux comprendre votre besoin et votre objectif de formation.</p></div> 
         <section class="reservation" aria-labelledby="titre-formulaire"> 
@@ -25,7 +25,7 @@
                     <div class="champ"><label for="nom">Nom complet *</label><input type="text" id="nom" name="nom" placeholder="Ex. : Alex M. Ngono" autocomplete="name" required></div> 
                     <div class="champ"><label for="email">Adresse email *</label><input type="email" id="email" name="email" placeholder="vous@exemple.com" autocomplete="email" required></div> 
                     <div class="champ"><label for="telephone">Téléphone mobile *</label><div class="telephone-input"><span class="telephone-prefix">+237</span><input type="tel" id="telephone" name="telephone" placeholder="6XXXXXXXX" inputmode="numeric" pattern="6[0-9]{8}" minlength="9" maxlength="9" autocomplete="tel-national" required></div></div> 
-                    <div class="champ"><label for="domaine">Domaine de formation *</label><select id="domaine" name="domaine" required><option value="">Choisissez un domaine</option><option value="developpement">Développement informatique</option><option value="bureautique">Bureautique</option><option value="reseau">Réseau informatique</option><option value="infographie">Infographie et design</option><option value="maintenance">Maintenance informatique</option><option value="autre">Autre / à préciser</option></select></div> 
+                    <div class="champ"><label for="domaine">Domaine de formation *</label><select id="domaine" name="domaine" required><option value="">Choisissez un domaine</option><option value="developpement">Développement logiciel assisté par IA</option><option value="design">Designs graphiques</option><option value="bureautique">Bureautique</option><option value="art-oratoire">Art oratoire</option><option value="reseau">Réseau et sécurité</option><option value="contenu">Création de contenu</option><option value="marketing">Marketing digital</option></select></div> 
                     <div class="champ champ-large"><span class="label-groupe">Type de parcours *</span><div class="parcours-options"><label class="option-parcours"><input type="radio" name="parcours" value="standard" required> Parcours standard</label><label class="option-parcours"><input type="radio" name="parcours" value="carte" required> Formation à la carte</label></div></div> 
                     <div class="champ champ-large"><label for="message">Votre objectif ou votre message</label><textarea id="message" name="message" placeholder="Parlez-nous de votre niveau, de vos objectifs ou de vos disponibilités..."></textarea></div> 
                 </div> 
@@ -34,8 +34,38 @@
             </form> 
         </section> 
     </main> 
-    <section class="cta-final" aria-label="Navigation de fin de page"><a class="cta-logo" href="index.html"><img src="IMAGES/1.jpg" alt="Logo Kore-Teck Academy"></a><nav class="cta-nav" aria-label="Navigation secondaire"><a href="index.html">Accueil</a><a href="formations.html#debut-formations">Formations</a><a href="A propos.html">À propos</a><a href="contact.html">Contact</a></nav><div class="cta-action"><a class="bouton-principal" href="entretien.html">Réserver un entretien →</a></div></section> 
-    <footer><p>© 2026 Kore-Teck Academy. Tous droits réservés.</p><p>Téléphone : +237 6 XX XX XX XX · Email : contact@kore-teck-academy.com</p></footer> 
+    <section class="cta-bandeau">
+    <div><p class="section-label">PASSEZ À L'ACTION</p><h2>Prêt à développer vos compétences ?</h2><p>Choisissez votre domaine et construisons ensemble votre prochain parcours de formation.</p></div>
+    <a class="bouton-principal" href="entretien.html">Réserver un entretien →</a>
+</section>
+<footer class="site-footer">
+    <div class="footer-grid">
+        <div class="footer-col footer-about">
+            <a href="index.html" class="footer-logo"><img src="IMAGES/1.jpg" alt="Logo Kore-Teck Academy"></a>
+            <p>Kore-Teck Academy accompagne les apprenants dans le développement de compétences pratiques et adaptées aux métiers du numérique et de la communication.</p>
+            <div class="social-links" aria-label="Réseaux sociaux">
+                <a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="LinkedIn">in</a>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h2>FORMATIONS</h2>
+            <a href="formations.html#developpement">Développement logiciel assisté par IA</a>
+            <a href="formations.html#design">Designs graphiques</a>
+            <a href="formations.html#bureautique">Bureautique</a>
+            <a href="formations.html#reseau">Réseau et sécurité</a>
+            <a href="formations.html">Voir toutes les formations →</a>
+            <a class="footer-appointment" href="entretien.html">Réserver un entretien →</a>
+        </div>
+        <div class="footer-col">
+            <h2>CONTACT</h2>
+            <p>Bafoussam, Cameroun</p>
+            <a href="mailto:contact@kore-teck-academy.com">contact@kore-teck-academy.com</a>
+            <a href="tel:+237600000000">+237 6 XX XX XX XX</a>
+            <a href="contact.html">Nous écrire →</a>
+        </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Kore-Teck Academy. Tous droits réservés.</span><span>Former. Accompagner. Faire évoluer.</span></div>
+</footer> 
     <script src="JS/script.js" defer></script> 
 </body> 
 </html> 

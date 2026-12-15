@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espace administrateur | Kore-Teck Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <header class="site-header"><a href="index.html"><img src="IMAGES/1.jpg" alt="Logo Kore-Teck Academy"></a><a
+            class="re" href="index.html">Retour au site →</a></header>
+    <main class="admin-page">
+        <div class="admin-wrap">
+            <div class="admin-intro">
+                <p class="section-label">GESTION DU SITE</p>
+                <h1>Espace administrateur</h1>
+                <p>Ajoutez les photos de la galerie et les images des actualités qui seront ensuite visibles sur le
+                    site.</p>
+            </div>
+            <div class="admin-notice"><strong>Prototype de démonstration :</strong> les éléments ajoutés ici sont
+                conservés dans le navigateur utilisé. Pour une vraie administration sécurisée, accessible sur plusieurs
+                appareils, il faudra connecter cette page à FastAPI et MySQL.</div>
+            <section class="admin-panel">
+                <h2>Ajouter une image à la galerie</h2>
+                <form class="admin-form" id="gallery-upload-form">
+                    <div class="champ champ-large"><label for="gallery-title">Titre de l’image</label><input
+                            id="gallery-title" name="title" required placeholder="Ex. Atelier pratique en réseau"></div>
+                    <div class="champ champ-large"><label for="gallery-file">Choisir une image</label><input
+                            id="gallery-file" name="image" type="file" accept="image/*" required></div><button
+                        type="submit">Ajouter à la galerie</button>
+                    <div class="admin-status" id="gallery-status" role="status"></div>
+                </form>
+                <div class="admin-list" id="admin-gallery-list"></div>
+            </section>
+            <section class="admin-panel">
+                <h2>Publier une actualité</h2>
+                <form class="admin-form" id="news-upload-form">
+                    <div class="champ"><label for="news-title">Titre de l’actualité</label><input id="news-title"
+                            name="title" required placeholder="Titre de l’article"></div>
+                    <div class="champ"><label for="news-date">Date</label><input id="news-date" name="date" type="date"
+                            required></div>
+                    <div class="champ champ-large"><label for="news-summary">Résumé</label><textarea id="news-summary"
+                            name="summary" required placeholder="Présentez brièvement l’actualité..."></textarea></div>
+                    <div class="champ champ-large"><label for="news-file">Image de l’actualité</label><input
+                            id="news-file" name="image" type="file" accept="image/*" required></div><button
+                        type="submit">Publier l’actualité</button>
+                    <div class="admin-status" id="news-status" role="status"></div>
+                </form>
+                <div class="admin-list" id="admin-news-list"></div>
+            </section>
+        </div>
+    </main>
+    <script src="JS/script.js" defer></script>
+</body>
+
+</html>
